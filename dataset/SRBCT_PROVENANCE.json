@@ -1,0 +1,32 @@
+[
+  {
+    "name": "srbct_matrix.mtx",
+    "source": "https://raw.githubusercontent.com/kleelab-bch/phet/main/samples/srbct_matrix.mtx",
+    "sha256": "336c8b28175ca362edbdb30d2cbd00c863c75b7f20aeca09c402d2901ea20fcd",
+    "size": 2600057
+  },
+  {
+    "name": "srbct_types.csv",
+    "source": "https://raw.githubusercontent.com/kleelab-bch/phet/main/samples/srbct_types.csv",
+    "sha256": "f1672ee0b52a144064d73420a88aae789f16f8d1c902c18688ae2ec8c734e4bb",
+    "size": 312
+  },
+  {
+    "name": "srbct_feature_names.csv",
+    "source": "https://raw.githubusercontent.com/kleelab-bch/phet/main/samples/srbct_feature_names.csv",
+    "sha256": "958114fc607b59eba3e47e4143301b963b381f6445614af08dc50d8e99dd37be",
+    "size": 18318
+  },
+  {
+    "name": "SRBCT.csv",
+    "derived_from": [
+      "srbct_matrix.mtx",
+      "srbct_types.csv",
+      "srbct_feature_names.csv"
+    ],
+    "sha256": "b4eb6a0cf8d7ce74c4f4dc50e525113f407a672478abc73d54f277365942d2b0",
+    "rows": 83,
+    "features": 2308,
+    "classes": 4
+  }
+]

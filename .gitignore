@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Run outputs (recreated by final_runner.py and the scripts)
+outputs/
+_SMOKE_TEST_ONLY_DO_NOT_PUBLISH/
+work/
+ablation_out/
+*.part
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

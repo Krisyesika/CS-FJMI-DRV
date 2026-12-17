@@ -1,0 +1,16 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.cff text eol=lf
+FINAL_PROTOCOL.json text eol=lf
+SOURCE_MANIFEST_SHA256.json text eol=lf
+requirements.txt text eol=lf
+
+# Keep data and result files byte-identical (their SHA-256 values are checked)
+dataset/** -text
+results/** -text
+splits/** -text
+*.xlsx binary
+*.mat binary
+*.gz binary

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper below."
+title: "CS-FJMI-DRV: Class-Specific Fuzzy Joint Mutual Information with Dynamic Representative Vectors"
+type: software
+license: MIT
+repository-code: "https://github.com/Krisyesika/CS-FJMI-DRV"
+authors:
+  - family-names: Krisyesika
+    orcid: "https://orcid.org/0009-0008-6560-4637"
+    affiliation: "Institut Teknologi Sepuluh Nopember; Universitas Widya Dharma Pontianak"
+  - family-names: Buliali
+    given-names: Joko Lianto
+    orcid: "https://orcid.org/0000-0002-0990-3164"
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Saikhu
+    given-names: Ahmad
+    orcid: "https://orcid.org/0000-0001-8753-263X"
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+keywords:
+  - feature selection
+  - fuzzy joint mutual information
+  - class-specific feature selection
+  - representative vectors
+preferred-citation:
+  type: article
+  title: "Class-Specific Fuzzy Joint Mutual Information with Dynamic Representative Vectors for Scalable Feature Selection"
+  journal: "Array"
+  year: 2026
+  status: submitted
+  authors:
+    - family-names: Krisyesika
+    - family-names: Buliali
+      given-names: Joko Lianto
+    - family-names: Saikhu
+      given-names: Ahmad

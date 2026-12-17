@@ -1,0 +1,440 @@
+{
+  "protocol_id": "ARRAY_R3_FINAL18_NATIVE_MATCHEDK_AUDITED_V2_20261114",
+  "seed": 42,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "min_class_count": 5,
+  "dataset_order": [
+    "Heart",
+    "Wine",
+    "Dermatology",
+    "Statlog",
+    "Leaf",
+    "Ecoli",
+    "Libras",
+    "SRBCT",
+    "Hayes",
+    "Soybean",
+    "Abalone",
+    "Arrhythmia",
+    "CLL",
+    "Lymphoma",
+    "Landsat",
+    "Optical",
+    "DryBean",
+    "Epileptic"
+  ],
+  "datasets": {
+    "Heart": {
+      "file": "heart_disease.xlsx",
+      "expected_raw_features": 13,
+      "matched_k": 3,
+      "categorical_columns": [
+        "sex",
+        "cp",
+        "fbs",
+        "restecg",
+        "exang",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        3,
+        5,
+        7
+      ]
+    },
+    "Wine": {
+      "file": "winequality_white.xlsx",
+      "expected_raw_features": 11,
+      "matched_k": 3,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        3,
+        5,
+        7
+      ]
+    },
+    "Dermatology": {
+      "file": "dermatology.xlsx",
+      "expected_raw_features": 34,
+      "matched_k": 5,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        5,
+        10,
+        15
+      ]
+    },
+    "Statlog": {
+      "file": "statlog.xlsx",
+      "expected_raw_features": 18,
+      "matched_k": 3,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        3,
+        5,
+        10
+      ]
+    },
+    "Leaf": {
+      "file": "leaf.xlsx",
+      "expected_raw_features": 14,
+      "matched_k": 3,
+      "categorical_columns": [],
+      "drop_columns": [
+        "a"
+      ],
+      "target": "class",
+      "matched_k_grid": [
+        3,
+        5,
+        7
+      ]
+    },
+    "Ecoli": {
+      "file": "ecoli.xlsx",
+      "expected_raw_features": 7,
+      "matched_k": 2,
+      "categorical_columns": [],
+      "drop_columns": [
+        "SequenceName"
+      ],
+      "target": "class",
+      "matched_k_grid": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Libras": {
+      "file": "LibrasMovement.xlsx",
+      "expected_raw_features": 90,
+      "matched_k": 5,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        5,
+        10,
+        20
+      ]
+    },
+    "SRBCT": {
+      "file": "SRBCT.csv",
+      "expected_raw_features": 2308,
+      "matched_k": 5,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        5,
+        10,
+        20
+      ]
+    },
+    "Hayes": {
+      "file": "hayes.xlsx",
+      "expected_raw_features": 4,
+      "matched_k": 3,
+      "categorical_columns": [
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "drop_columns": [
+        "a"
+      ],
+      "target": "class",
+      "matched_k_grid": [
+        3,
+        5,
+        7
+      ]
+    },
+    "Soybean": {
+      "file": "soybeanlarge.xlsx",
+      "expected_raw_features": 35,
+      "matched_k": 5,
+      "categorical_columns": [
+        "*"
+      ],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        5,
+        10,
+        20
+      ]
+    },
+    "Abalone": {
+      "file": "abalone.xlsx",
+      "expected_raw_features": 8,
+      "matched_k": 3,
+      "categorical_columns": [
+        "Sex"
+      ],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        3,
+        5,
+        7
+      ]
+    },
+    "Arrhythmia": {
+      "file": "Arrhythmia2.xlsx",
+      "expected_raw_features": 279,
+      "matched_k": 5,
+      "categorical_columns": [
+        "1"
+      ],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        5,
+        10,
+        20
+      ]
+    },
+    "CLL": {
+      "file": "CLL-SUB-111.mat",
+      "expected_raw_features": 11340,
+      "matched_k": 5,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "mat_x": "X",
+      "mat_y": "Y",
+      "matched_k_grid": [
+        5,
+        10,
+        20
+      ]
+    },
+    "Lymphoma": {
+      "file": "lymphoma.mat",
+      "expected_raw_features": 4026,
+      "matched_k": 5,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "mat_x": "X",
+      "mat_y": "Y",
+      "matched_k_grid": [
+        5,
+        10,
+        20
+      ]
+    },
+    "Landsat": {
+      "file": "landsatsatellite.xlsx",
+      "expected_raw_features": 36,
+      "matched_k": 5,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        5,
+        10,
+        20
+      ]
+    },
+    "Optical": {
+      "file": "optical_recognition.xlsx",
+      "expected_raw_features": 64,
+      "matched_k": 5,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        5,
+        10,
+        20
+      ]
+    },
+    "DryBean": {
+      "file": "Dry_Bean_Dataset.xlsx",
+      "expected_raw_features": 16,
+      "matched_k": 5,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        5,
+        10,
+        12
+      ]
+    },
+    "Epileptic": {
+      "file": "Epileptic_Seizure_Recognition.xlsx",
+      "expected_raw_features": 178,
+      "matched_k": 5,
+      "categorical_columns": [],
+      "drop_columns": [],
+      "target": "class",
+      "matched_k_grid": [
+        5,
+        10,
+        20
+      ]
+    }
+  },
+  "methods": [
+    "CS-FJMI-DRV",
+    "CMIM",
+    "FH",
+    "FJMI",
+    "FJMIIV",
+    "FJMIUR",
+    "JMI",
+    "MIFS",
+    "MIM",
+    "mRMR",
+    "CSFITFS",
+    "CSMRmRMC",
+    "CSRRWFS"
+  ],
+  "classifiers": [
+    "KNN",
+    "SVM",
+    "RF"
+  ],
+  "selection_frequency": "once_on_outer_training_for_both_arms",
+  "feature_filter": {
+    "all_missing": "drop_outer_train",
+    "constant": "drop_after_impute_encode_outer_train",
+    "variance_threshold": 0.0,
+    "identifier": "explicit_manifest"
+  },
+  "categorical_encoding": "onehot_nominal_columns_outer_train_fit_handle_unknown_ignore",
+  "numeric_imputation": "median_outer_train_fit",
+  "categorical_imputation": "most_frequent_outer_train_fit",
+  "selector_scaling": "MinMaxScaler_outer_train_fit_clip_false_except_FJMIIV_unscaled",
+  "classifier_protocol": "outer_train_fixed_subset_inner_GridSearchCV_3fold_macro_f1_then_sigmoid_CalibratedClassifierCV_cv3",
+  "calibration_change_from_historical": "OUT_OF_FOLD_CALIBRATION_REPLACES_IN_SAMPLE_PREFIT; BOTH_ARMS_IDENTICAL",
+  "k_policy": "predeclared_primary_k_per_dataset; no_test_score_based_choice; infeasible_no_padding",
+  "exact_k_adapter": "minrank_equal_class_1.0",
+  "fjmiur_variant": "FJMIUR_ISUR_PAPER_MULTICLASS_V1_20261111",
+  "selector_config": {
+    "exact_k_adapter": "minrank_equal_class_1.0",
+    "selectors": {
+      "per_class_budget": 10,
+      "gamma": 1.0,
+      "rm_mode": "average",
+      "stop_mode": "none",
+      "delta": 0.01,
+      "legacy_ratio": 0.5,
+      "csfitfs_constant_policy": "error",
+      "csmrmrmc_bins": 5,
+      "csrrwfs_radius": 0.15,
+      "csrrwfs_internal_scale": true,
+      "rrw_zero_policy": "raise"
+    }
+  },
+  "historic_grid": {
+    "KNN": {
+      "n_neighbors": [
+        3,
+        5,
+        7
+      ],
+      "weights": [
+        "uniform",
+        "distance"
+      ]
+    },
+    "SVM": {
+      "C": [
+        1,
+        10
+      ],
+      "kernel": [
+        "rbf"
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "RF": {
+      "n_estimators": [
+        100,
+        500
+      ],
+      "class_weight": [
+        null,
+        "balanced"
+      ]
+    }
+  },
+  "resource_guard_fraction": 0.6,
+  "pairwise_working_matrix_multiplier": 32,
+  "worker_timeout_seconds": 14400,
+  "max_retries_technical": 1,
+  "run_environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "psutil": "7.2.2"
+  },
+  "important_protocol_caveats": [
+    "A NEW unified 18x13 rerun. It is NOT numerically identical to original manuscript tables and must replace them as a complete panel if used.",
+    "The native and matched-k arms share folds, sample pruning, outer preprocessing and calibrated classifier protocol.",
+    "One-hot makes each encoded dummy column a feature, not grouped original attribute. Matched-k counts encoded columns.",
+    "Some methods may return fewer than k unique features. These remain INFEASIBLE_STOPPING; no arbitrary padding.",
+    "Classwise selector algorithm-internal filters/stopping remain unchanged and are separately logged.",
+    "FJMIIV consumes unscaled (but imputed/encoded/masked) input for selector only; classifier uses the common scaled columns.",
+    "Feature selection is once on outer train, not refitted for inner tuning; this matches chosen design but is not fully-nested selection CV.",
+    "Outer-train preprocessor fixed during inner hyperparameter tuning. Unbiased outer-test evaluation but inner scores may be optimistic.",
+    "Historical in-sample sigmoid prefit replaced by cross-validated sigmoid calibration for both arms.",
+    "SRBCT additional data sourced from supplied SRBCT.csv. Its labels/sample count must match preflight.",
+    "Large N or D baseline algorithms may incur RESOURCE_GUARD or TIMEOUT; results are not fabricated."
+  ],
+  "evaluation_arms": [
+    "native",
+    "matched_k1",
+    "matched_k2",
+    "matched_k3"
+  ],
+  "matched_k_grid_status": "PREDECLARED_3_PER_DATASET_NO_TEST_RESULT_SELECTION",
+  "additional_metrics": [
+    "micro_average_precision_pr_auc",
+    "selection_seconds",
+    "outer_preprocessing_seconds",
+    "classifier_seconds",
+    "pipeline_sum_seconds",
+    "feature_reduction_percent",
+    "CFS_style_merit",
+    "Kuncheva_index",
+    "mean_pairwise_overlap",
+    "Friedman_average_ranks",
+    "Nemenyi_critical_difference",
+    "Wilcoxon_Holm",
+    "Cliffs_delta",
+    "feasibility_matrix"
+  ],
+  "probability_cache": "compressed_npz_per_outer_test_task_with_sha256",
+  "statistic_policy": "complete_five_fold_per_classifier; paired complete datasets across all three classifiers; N varied reported; Friedman complete 13 methods common dataset panel only",
+  "cfs_merit_caution": "descriptive only: mutual_info_classif feature-class and signed Pearson feature-feature as in manuscript Eq32; report undefined if denominator<=0; applied on outer-train",
+  "stability_policy": "KI only for common exact feature-name universe across outer folds; MPO descriptive overlap by feature identity; variable subset sizes descriptive approximation",
+  "runtime_policy": "selector measured once per outer fold; preprocessing measured; pipeline component sum is a component-summed estimate not necessarily isolated wall-clock; no direct cross-hardware comparison",
+  "limitations_not_solved_by_this_package": [
+    "Legacy ablation (RM, t-norm, stopping, gamma) and prototype-versus-pairwise agreement experiments are independent experiments, not inferred from 18x13 native/matched run",
+    "User manuscript original numerical values cannot be spliced with new output",
+    "Source adaptations are not proof of identity to original authors private code"
+  ]
+}
